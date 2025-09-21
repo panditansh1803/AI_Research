@@ -1,0 +1,5 @@
+{
+  "name": "AI Research Agent",
+  "description": "An intelligent agent that takes a user query, finds relevant online sources, summarizes the findings into a structured report, and saves it for future reference. This provides a streamlined way to conduct and review research on various topics.",
+  "requestFramePermissions": []
+}
